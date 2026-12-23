@@ -1,0 +1,26 @@
+{
+  "dataset": "example_3d_mri",
+  "splits": {
+    "train": [
+      {
+        "case_id": "CASE_001",
+        "images": ["images/CASE_001.nii.gz"],
+        "label": "labels/CASE_001.nii.gz"
+      }
+    ],
+    "val": [
+      {
+        "case_id": "CASE_002",
+        "images": ["images/CASE_002.nii.gz"],
+        "label": "labels/CASE_002.nii.gz"
+      }
+    ],
+    "test": [
+      {
+        "case_id": "CASE_003",
+        "images": ["images/CASE_003.nii.gz"],
+        "label": "labels/CASE_003.nii.gz"
+      }
+    ]
+  }
+}
